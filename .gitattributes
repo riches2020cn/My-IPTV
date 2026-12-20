@@ -1,0 +1,17 @@
+* text=auto eol=lf
+
+*.m3u    text eol=lf
+*.list   text eol=lf
+*.txt    text eol=lf
+*.yaml   text eol=lf
+*.yml    text eol=lf
+*.sh     text eol=lf
+*.py     text eol=lf
+*.config text eol=lf
+*.mk     text eol=lf
+
+*.bat    text eol=crlf
+*.cmd    text eol=crlf
+*.ps1    text eol=crlf
+
+*.mrs    binary
